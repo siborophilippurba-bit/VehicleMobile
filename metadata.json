@@ -1,0 +1,7 @@
+{
+  "name": "Assist Forward AI車両登録アプリ",
+  "description": "新規車両登録の初期ステップ（顧客情報・車検証OCR・車両写真）をスマホで完結させるための特化型アプリです。撮影後はウェブ版で継続可能です。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,11 @@
+
+{
+  "name": "assist-forward-ai-app",
+  "version": "1.0.0",
+  "description": "Assist Forward AI Vehicle Registration App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
